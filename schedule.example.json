@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    {
+      "name": "bloque-manana",
+      "sourceChatId": "5211111111111@c.us",
+      "targetChatId": "5212222222222@c.us",
+      "windowStart": "2026-05-18T10:55:12-05:00",
+      "windowEnd": "2026-05-18T11:02:23-05:00",
+      "messageIds": [
+        "false_5211111111111@c.us_3EB0...",
+        "false_5211111111111@c.us_3EB1...",
+        "false_5211111111111@c.us_3EB2..."
+      ],
+      "perMessageMinDelayMs": 1500,
+      "perMessageMaxDelayMs": 5000
+    },
+    {
+      "name": "bloque-mediodia",
+      "sourceChatId": "5211111111111@c.us",
+      "targetChatId": "5212222222222@c.us",
+      "windowStart": "2026-05-18T12:54:02-05:00",
+      "windowEnd": "2026-05-18T13:04:08-05:00",
+      "messageIds": [
+        "false_5211111111111@c.us_3EC0...",
+        "false_5211111111111@c.us_3EC1...",
+        "false_5211111111111@c.us_3EC2..."
+      ]
+    }
+  ]
+}
